@@ -72,5 +72,27 @@ func main() {
 		"7. Kebutuhan Rumah Tangga",
 		"8. Lain-lain",
 	}
-
+	garis := "|--------------------------------------------------|"
+	garisMenu := "|----------------|----------------|----------------|"
+	garisStok := "|----|--------------------------|-------|----------|"
+	garisHarga := "|----|--------------------------|----------|-------|"
+	garisTambah := "|--------------------------|-------|---------------|"
+	garisStruk := "|---------------------|-----|----------|-----------|"
+	garisTotal := "|--------------------------------------|-----------|"
+	
+	for {
+		var menu int
+		var menu int
+		fmt.Println("\n" + garis)
+		fmt.Printf("| %-48s |\n", "      SELAMAT DATANG DI LAVERDA MINIMARKET")
+		fmt.Println(garis)
+		fmt.Printf("| %-48s |\n", "             MENU UTAMA MINIMARKET")
+		fmt.Println(garisMenu)
+		fmt.Printf("| %-14s | %-14s | %-14s |\n", "1. Cek Stok", "2. List Harga", "3. Kasir")
+		fmt.Println(garisMenu)
+		fmt.Printf("| %-14s | %-14s | %-14s |\n", "4. Bayar", "0. Keluar", "")
+		fmt.Println(garisMenu)
+		fmt.Print("Pilih menu: ")
+		fmt.Scan(&menu)
+	}
 }
