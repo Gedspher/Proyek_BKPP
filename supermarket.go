@@ -3,15 +3,15 @@ package main
 import "fmt"
 
 type Produk struct {
-	Nama string
-	Harga int
-	Stok  int
+	Nama   string
+	Harga  int
+	Stok   int
 	Satuan string
-	Beli int
+	Beli   int
 }
 
 func main() {
-	produk := [40]Produk{
+	produk := [40]Produk{ //ini variabel produk gak di pakai di bawah makanya error, plus ini juga perlu di perbaiki uhh arahnya kan harusnya (nama, harga, stok ssatuan, beli | sedangkan ini nama, stok, harga, satuan, beli)
 		//1. Sembako
 		{"Beras 5 kg", 120, 81500, "pcs", 0},
 		{"Minyak Goreng 1 L", 200, 22700, "pcs", 0},
@@ -62,7 +62,7 @@ func main() {
 		{"Plester Luka", 50, 10500, "pack", 0},
 	}
 
-	kategori := [8]string{
+	kategori := [8]string{ //ini variabbel kategori juga gak di mention di bawah makanya error, bagian ini juga perlu kategori buat exit biar bisa di run programnya
 		"1. Sembako",
 		"2. Minuman",
 		"3. Makanan Instan",
@@ -79,12 +79,11 @@ func main() {
 	garisTambah := "|--------------------------|-------|---------------|"
 	garisStruk := "|---------------------|-----|----------|-----------|"
 	garisTotal := "|--------------------------------------|-----------|"
-	
+
 	for {
 		var menu int
-		var menu int
+		var menu int //ini harusnya cuman ada satu var menu int
 		fmt.Println("\n" + garis)
-		fmt.Printf("| %-48s |\n", "      SELAMAT DATANG DI LAVERDA MINIMARKET")
 		fmt.Println(garis)
 		fmt.Printf("| %-48s |\n", "             MENU UTAMA MINIMARKET")
 		fmt.Println(garisMenu)
