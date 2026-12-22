@@ -73,13 +73,4 @@ func main() {
 		"8. Lain-lain",
 	}
 
-	for {
-		var menu int
-		fmt.Println("|--------------------------------------------------|")
-		fmt.Printf("| %-48s |\n", " SELAMAT DATANG DI LAVERDA MARKET!")
-		fmt.Println("|--------------------------------------------------|")
-		fmt.Printf("| %-48s \n", "Menu Utama Laverda Market")
-		fmt.Println("|--------------------------------------------------|")
-		
-	}
 }
