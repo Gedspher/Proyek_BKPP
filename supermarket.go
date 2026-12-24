@@ -83,6 +83,7 @@ func main() {
 	for {
 		var menu int
 		fmt.Println("\n" + garis)
+		fmt.Printf("| %-48s |\n", "SELAMAT DATANG DI LAVERDA MARKET!")
 		fmt.Println(garis)
 		fmt.Printf("| %-48s |\n", "             MENU UTAMA MINIMARKET")
 		fmt.Println(garisMenu)
